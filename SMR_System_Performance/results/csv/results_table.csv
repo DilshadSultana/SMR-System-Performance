@@ -1,0 +1,5 @@
+,Energy_MWh,Avg_output_MW,Capacity_factor_%,Min_output_MW,Max_output_MW,MAE_MW,RMSE_MW,Max_abs_error_MW,Target_shortfall_energy_MWh,Target_overproduction_energy_MWh,Unmet_energy_MWh,Excess_energy_MWh,Max_ramp_up_MW_per_min,Max_ramp_down_MW_per_min,Ramping_steps,Total_variation_MW,Hours_at_max,Hours_at_min
+S1 Constant baseload,7200.0,300.0,100.0,300.0,300.0,123.2454,129.4286,195.0,0.0,2957.8889,0.0,2957.8889,0.0,0.0,0.0,0.0,24.0,0.0
+"S3/S4 Case A (min 50%, ramp 1%/min)",4418.3663,184.0986,61.3662,150.0,300.0,7.5289,16.064,45.0,2.2192,178.4745,2.2192,178.4745,3.0,-3.0,1053.0,374.1675,0.0167,6.45
+"S3/S4 Case B (min 40%, ramp 2%/min)",4273.5373,178.0641,59.3547,120.0,300.0,1.3094,3.9416,15.0,0.0,31.4262,0.0,31.4262,3.8766,-3.2163,1247.0,432.8343,0.0167,3.2167
+"S3/S4 Case C (min 30%, ramp 5%/min)",4242.1111,176.7546,58.9182,105.0,300.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.8766,-3.2163,1439.0,462.8343,0.0167,0.0
