@@ -1,0 +1,16 @@
+[project]
+name = "bwrx300-load-following-study"
+version = "1.2.0"
+description = "Transparent system-level dispatch model for an SMR-referenced unit"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Dilshad Sultana" }]
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<4", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+report = ["python-docx>=1.1"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]

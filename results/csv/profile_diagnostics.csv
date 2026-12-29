@@ -1,0 +1,3 @@
+Profile,Required_ramp_symmetric_MW_per_min,Required_ramp_up_MW_per_min,Required_ramp_down_MW_per_min,Max_target_MW,Min_target_MW
+P1_evening_peak,3.8765734343926113,3.8765734343926113,3.2162985675878417,300.0,105.0
+P2_duck_curve,8.69051156609899,8.69051156609899,1.4685588133727947,300.0,75.0
